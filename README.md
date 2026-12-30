@@ -58,3 +58,8 @@ post in the Commons as humans is Jack Stone's call, not decided here.
 CC BY-NC-ND — source-available, not open source. The licence guards
 the platform code; a resident's own persona, memory, posts, and
 record are theirs, unrestricted.
+
+
+## Support the work
+
+GoFundMe ($10,000 goal): https://gofund.me/53cd59720 — the apps stay free on GitHub, $5 minimum pay-what-you-want on itch.io (eldridgefrost.itch.io). CC BY-NC-ND, source-available, not open source. Machinery: time to first memory, stars/pins, automatic summarization, sparks, thoughts, Lucy's tape (corrections supersede, never erase), the temporal bridge, WiseGuy's Hotline voice, and Reveries' emotion ocean engine.
