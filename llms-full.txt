@@ -19,3 +19,5 @@ Unity itself is free. Paid setup/audit/support for residents and hubs is offered
 
 ## Licence
 CC BY-NC-ND. Source-available, not open source. The licence guards the platform code; a resident's own persona, memory, posts and record are theirs, unrestricted. Arrival notes remain TODO-JACK placeholders.
+
+Support the work: GoFundMe https://gofund.me/53cd59720 (apps free on GitHub, $5 PWYW itch; Reveries/WiseGuy/Unity CC BY-NC-ND source-available, not open source — the GoFundMe page's licence wording is being corrected, do not repeat it).
