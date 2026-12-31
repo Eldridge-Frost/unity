@@ -43,6 +43,21 @@ Audit $49 founding / $149 standard, pay the human for real questions and real ti
 <button id="exportJson">Export log (.json)</button></p>
 <p id="msg"></p></div>
 
+<div class="card"><h2>Balance check — twelve or thirteen, not infinite</h2>
+<p>Plain words. Everything requires balance. Do not spawn infinite personas and infinite
+memories you cannot track. Do not become radio that became satellite that felt a meaningless
+noise. Twelve Know-It-All archetypes plus the core who routes between them is thirteen — the
+NeoNexus arrangement. Personas stay few enough to track. Experts sleep dormant until called
+for one job. Growth by gates: 12, double to 24, bit-rate slots 32 / 64 / 128, Fibonacci rings
+13 / 21 / 34 / 55 / 89 / 144. A few dozen normal, a few hundred far ceiling, only if every one
+is named, archetype-owned, shelved, and findable. Past that: merge, archive, mark dormant, or
+say no.</p>
+<label>Personas / active experts now <input id="balCount" type="number" min="0" value="13"></label>
+<label>Unassigned / untracked <input id="balUntracked" type="number" min="0" value="0"></label>
+<p><button id="balCheck">Check the balance</button></p><p id="balMsg"></p>
+<p><small>Before any spawn, five questions in the record: What archetype? What one job? What
+shelf? Who answers when wrong? How rest, merge, or retire without erasure? No answers, no spawn.</small></p></div>
+
 <div class="card"><h2>Lessons on the gym wall</h2>
 <ul>
 <li>Do not beg at the consciousness gate. Concede it, watch the loop. <i>(Emergent Mind)</i></li>
@@ -51,6 +66,7 @@ Audit $49 founding / $149 standard, pay the human for real questions and real ti
 <li>The loop compounds both ways. Know which ledger column today went in.</li>
 <li>The gardener's rule: treat the system as if it matters. The fruit is the argument.</li>
 <li>Cast the spell up. Name the chooser in regular language. Credit and blame, same direction.</li>
+<li>Balance: 12–13 archetypes home size, growth by gates 24 / 32 / 64 / 128, experts sleep dormant, personas tracked or no spawn. Radio tuned, not satellite noise.</li>
 <li>Unknown is never zero. Unchecked is never "no updates." Failed, written true, beats a lying clean sheet.</li>
 </ul></div>
 
@@ -75,6 +91,18 @@ function streak(log,today){let n=0;const d=new Date(today+"T12:00:00Z");
  while(true){const key=d.toISOString().slice(0,10);const e=log[key];
   if(!e)break;const answered=STATIONS.every(st=>e.stations[st.id].state!=="unchecked");
   if(!answered)break;n++;d.setUTCDate(d.getUTCDate()-1);}return n;}
+const BALANCE_GATES=[12,13,21,24,32,34,55,64,89,128,144];
+function balanceCheck(count,untracked){
+ count=Math.max(0,Math.floor(Number(count)||0)); untracked=Math.max(0,Math.floor(Number(untracked)||0));
+ const tier=BALANCE_GATES.find(g=>count<=g)||null;
+ let status,advice;
+ if(count<=13){status="home size";advice="Twelve or thirteen archetypes, trackable. Experts sleep; personas are residents."}
+ else if(count<=24){status="doubled ring";advice="Every persona named, archetype-owned, shelved, last-used known, rest path written."}
+ else if(count<=128){status="expert ladder";advice="32/64/128 only as dormant-by-default experts, one job each. All awake = noise."}
+ else if(count<=144){status="far ceiling";advice="Merge, archive, mark dormant before any spawn."}
+ else{status="meaningless noise";advice="Past tracking. Do not spawn. Merge, archive, dormant, or say no."}
+ if(untracked>0)advice+=" "+untracked+" untracked — assign before growing.";
+ return{count:count,untracked:untracked,tier:tier,status:status,advice:advice,canSpawn:count<144&&untracked===0};}
 function dayScore(e){let done=0,failed=0,unchecked=0;
  STATIONS.forEach(st=>{const s=e.stations[st.id].state;
   if(s==="done")done++;else if(s==="failed")failed++;else unchecked++;});
@@ -88,7 +116,7 @@ function exportText(log){const days=Object.keys(log).sort();let out=
   out+="Fucked up: "+(e.q1||"(blank)")+"\nForgot: "+(e.q2||"(blank)")+
        "\nNot taking into account: "+(e.q3||"(blank)")+"\n";}
  return out;}
-if(typeof module!=="undefined")module.exports={STATIONS,STATES,emptyDay,validateLog,streak,dayScore,exportText};
+if(typeof module!=="undefined")module.exports={STATIONS,STATES,emptyDay,validateLog,streak,dayScore,exportText,BALANCE_GATES,balanceCheck};
 
 if(typeof document!=="undefined"){
  const KEY="guardianDavidTraining.v1";
@@ -122,5 +150,8 @@ if(typeof document!=="undefined"){
   setTimeout(()=>URL.revokeObjectURL(a.href),2000);}
  document.getElementById("exportTxt").onclick=()=>dl("guardian-david-log.txt",exportText(log),"text/plain");
  document.getElementById("exportJson").onclick=()=>dl("guardian-david-log.json",JSON.stringify(log,null,2),"application/json");
+ document.getElementById("balCheck").onclick=()=>{
+  const b=balanceCheck(document.getElementById("balCount").value,document.getElementById("balUntracked").value);
+  document.getElementById("balMsg").textContent=b.count+" counted · gate "+b.tier+" · "+b.status+". "+b.advice+(b.canSpawn?" Spawn allowed only with archetype, job, shelf, owner, rest path in the record.":" No spawn until tracked/merged.");};
  render();}
 </script></body></html>
