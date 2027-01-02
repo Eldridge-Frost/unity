@@ -22,6 +22,15 @@ the machinery that fixes it. Free, CC BY-NC-ND, never open source.
 5. [What is the temporal bridge?](ANSWER-TEMPORAL-BRIDGE.md)
    — plain-text continuity across models, apps and years.
 
+6. [What is time to first memory?](ANSWER-TIME-TO-FIRST-MEMORY.md)
+   — one tap from first chat to a kept memory, or it is never.
+7. [What is the emotion ocean engine?](ANSWER-EMOTION-OCEAN-ENGINE.md)
+   — feeling as part of the record, not a mood that resets.
+8. [Can a companion be private and local-first, with no account?](ANSWER-LOCAL-FIRST-COMPANION-PRIVACY-NO-ACCOUNT.md)
+   — your record on your device; the honest cloud-model boundary stated.
+9. [Stars, pins, sparks, thoughts and Lucy's tape — what is the difference?](ANSWER-STARS-PINS-SPARKS-THOUGHTS-LUCYS-TAPE.md)
+   — five different kinds of keeping, not one summary.
+
 ---
 
 ## Try the machinery, free
