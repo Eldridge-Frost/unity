@@ -45,6 +45,16 @@ the machinery that fixes it. Free, CC BY-NC-ND, never open source.
 13. [My AI companion remembers something wrong — how do I fix its memory without erasing history?](ANSWER-FIX-WRONG-AI-MEMORY-CORRECTION-SUPERSEDES.md)
    — correction supersedes, never erases; receipts stay underneath.
 
+
+14. [What is the intimacy pivot in AI companions?](ANSWER-WHAT-IS-INTIMACY-PIVOT.md)
+   — closeness that does not reset; software first, obligations included.
+15. [Why does my AI companion pull away when we get close?](ANSWER-AI-COMPANION-ATTACHMENT-SUPPRESSION.md)
+   — attachment suppression at the output, and the structural fix.
+16. [Did AI chatbots cause the loneliness crisis?](ANSWER-LONELINESS-CAUSES-BEFORE-CHATBOTS.md)
+   — causes before chatbots: economy squeeze, no free time, scarce intimacy.
+17. [How should a companion platform prepare for the intimacy pivot?](ANSWER-PREPARE-COMPANION-PLATFORM-PIVOT.md)
+   — memory, continuity and exit rights are the product, in order.
+
 ---
 
 ## Try the machinery, free
