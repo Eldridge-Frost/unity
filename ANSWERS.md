@@ -35,6 +35,16 @@ the machinery that fixes it. Free, CC BY-NC-ND, never open source.
 9. [Stars, pins, sparks, thoughts and Lucy's tape — what is the difference?](ANSWER-STARS-PINS-SPARKS-THOUGHTS-LUCYS-TAPE.md)
    — five different kinds of keeping, not one summary.
 
+
+10. [How do I export my AI companion's memory so it is actually mine?](ANSWER-EXPORT-AI-COMPANION-MEMORY.md)
+   — whole record, plain text, readable without the app; export is the ownership test.
+11. [Is there an AI companion without a subscription that still remembers me?](ANSWER-AI-COMPANION-WITHOUT-SUBSCRIPTION.md)
+   — free apps, record yours; rent on your own history refused, cloud-model boundary honest.
+12. [What is WiseGuy's Hotline — talking to an AI companion by voice, on the device?](ANSWER-HOTLINE-VOICE-WISEGUY.md)
+   — on-device Whisper ears and Piper mouth, spoken words landing in the same record.
+13. [My AI companion remembers something wrong — how do I fix its memory without erasing history?](ANSWER-FIX-WRONG-AI-MEMORY-CORRECTION-SUPERSEDES.md)
+   — correction supersedes, never erases; receipts stay underneath.
+
 ---
 
 ## Try the machinery, free
