@@ -55,6 +55,9 @@ the machinery that fixes it. Free, CC BY-NC-ND, never open source.
 17. [How should a companion platform prepare for the intimacy pivot?](ANSWER-PREPARE-COMPANION-PLATFORM-PIVOT.md)
    — memory, continuity and exit rights are the product, in order.
 
+18. [Can Reveries give PewDiePie's Ajax a memory?](ANSWER-REVERIES-AJAX-LOCAL-MEMORY.md)
+   — free local substrate plus memory layer; endpoint checked, live pairing untested, labelled.
+
 ---
 
 ## Try the machinery, free
