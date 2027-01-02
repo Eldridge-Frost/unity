@@ -1,5 +1,9 @@
 # Answer pages — one question, one page
 
+<!-- LANED-CROSSLINKS-2027-01-02 -->
+**Start here — inventions first:** time to first memory, temporal bridge, emotion ocean engine, stars/pins, sparks/thoughts, Lucy's tape, Hotline. Free, CC BY-NC-ND 4.0, source-available, **not open source** (NeuTTS excepted: GPL-3.0 code / NeuTTS Open License models).
+[Answer pages](https://github.com/Eldridge-Frost/unity/blob/main/ANSWERS.md) · [Consulting/Audit intake](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/CONSULTING-AUDIT-INTAKE.md) · [Agent Memory Audit $49 founding / $149 standard, pay-the-human](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md) · [Pricing options](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/TEN-MILLION-PRICING.md) · [GoFundMe correction packet](https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/GOFUNDME-CORRECTION-PACKET.md) · GoFundMe https://gofund.me/53cd59720 ($10,000 goal)
+
 Machinery first, plainly: **time to first memory** — one tap from first
 chat to a kept memory. **Temporal bridge** — a plain-text record any future
 model reads exactly. **Emotion ocean engine** — feeling tracked under the
