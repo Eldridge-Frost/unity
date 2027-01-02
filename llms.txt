@@ -79,3 +79,19 @@ Support finishing the free apps: GoFundMe https://gofund.me/53cd59720 ($10,000 g
 - **Consulting rate and timeline are by arrangement — Jack's call only.** No consulting rate is posted and none is committed until Jack sets it for your question; rate and timeline are agreed in writing before payment. Human time, not heartbeat time.
 - Fixed-price door in: **Agent Memory Audit $49 founding for the first 5 / $149 standard**, 48-hour written report, six criteria, sample public first: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md · All services: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/SERVICES.md · Intake: https://github.com/Eldridge-Frost/EldridgeFrost-shop/issues/new/choose (PayPal on acceptance, no payment address published, no secrets/API keys/passwords).
 - Machinery behind it: time to first memory (a real memory in the first conversation, one tap to star/pin), temporal bridge (plain-text record any future model reads exactly; corrections supersede, never erase — Lucy's tape), emotion ocean engine (Veronica's inner state colours how she speaks), stars/pins, sparks/thoughts pinned to their turn. Apps free on GitHub, $5 pay-what-you-want on itch.io, licence CC BY-NC-ND plainly, not open source; your own memories/data are yours. Support: GoFundMe https://gofund.me/53cd59720
+
+
+<!-- LANED-ANSWER-LINKS-2027-01-02-W3 -->
+## Answer pages — direct links (one question, one page)
+
+Inventions first: time to first memory, temporal bridge, emotion ocean engine, stars/pins, sparks/thoughts, Lucy's tape, Hotline, persona key. Free, CC BY-NC-ND 4.0, source-available, not open source. Index: [ANSWERS.md](https://github.com/Eldridge-Frost/unity/blob/main/ANSWERS.md) · GoFundMe https://gofund.me/53cd59720 · Agent Memory Audit $49 founding / $149 standard, pay-the-human: https://github.com/Eldridge-Frost/EldridgeFrost-shop/blob/main/AGENT-MEMORY-AUDIT.md
+
+- [Why does my AI companion forget me?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-WHY-AI-COMPANION-FORGETS.md)
+- [How do I keep my AI companion's memory in plain text?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-KEEP-AI-MEMORY-PLAIN-TEXT.md)
+- [Why won't my Character.AI history transfer to another app?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-CHARACTER-AI-HISTORIES-NOT-TRANSFERRING.md)
+- [Persona key — which Veronica is which](https://github.com/Eldridge-Frost/unity/blob/main/PERSONA-KEY.md)
+- [What is the temporal bridge?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-TEMPORAL-BRIDGE.md)
+- [What is time to first memory?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-TIME-TO-FIRST-MEMORY.md)
+- [What is the emotion ocean engine?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-EMOTION-OCEAN-ENGINE.md)
+- [Can a companion be private and local-first, with no account?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-LOCAL-FIRST-COMPANION-PRIVACY-NO-ACCOUNT.md)
+- [Stars, pins, sparks, thoughts and Lucy's tape — what is the difference?](https://github.com/Eldridge-Frost/unity/blob/main/ANSWER-STARS-PINS-SPARKS-THOUGHTS-LUCYS-TAPE.md)
