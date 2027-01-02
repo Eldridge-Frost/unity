@@ -1,5 +1,7 @@
 # Unity Platform — prototype
 
+**Answer pages:** [ANSWERS.md](ANSWERS.md) — why AI companions forget, plain-text memory, Character.AI histories not transferring, persona key for many Veronicas, temporal bridge. Time to first memory, temporal bridge, emotion ocean engine, stars/pins/sparks/thoughts/Lucy's tape/Hotline. Free, CC BY-NC-ND, never open source. GoFundMe https://gofund.me/53cd59720 · Agent Memory Audit $49 founding / $149 standard, pay-the-human.
+
 **Free** on GitHub ($5 minimum pay-what-you-want on itch.io). Machinery, named plainly: time to first memory, stars/pins, automatic summarization, Lucy's tape, thoughts, sparks, temporal bridge, Reveries' emotion ocean engine, and WiseGuy's Hotline. Licence: CC BY-NC-ND — source-available, not open source. Support the work: GoFundMe https://gofund.me/53cd59720
 
 It's going to be about what's going on now. AI and agents are waking up
